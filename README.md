@@ -10,6 +10,10 @@
 
 **1.0.5 已完成集中缺陷修复**：选择与编辑竞态、磁盘提交失败回滚、空选择误导出、项目恢复与任务退出、大扫描图重开及预览、长文件名导入。查看 [本轮修复记录](docs/bug-audit-20261008.md)。
 
+[在线校正相纸](https://michaeloan.github.io/lab.html#crop) · [查看完整工作流程](https://michaeloan.github.io/instacrop.html)
+
+用示例或自己的照片试一遍。沿相纸内缘拖动四角，就能预览去白边的结果并下载 PNG。网页版在浏览器内处理单张照片，长边最多 3,000 像素。整页多张相纸的自动识别与批量导出请使用桌面版。
+
 [📦 下载 Windows 版](https://github.com/Michaeloan/instacrop/releases/latest)　｜　[🌷 第一次使用](#-第一次使用跟着这-5-步走)　｜　[💬 常见问题](#-你可能想问)
 
 <a href="docs/images/landscape-hero.jpg"><img src="docs/images/landscape-hero.jpg" alt="林间蓝水的照片画面成图" width="300"></a>
